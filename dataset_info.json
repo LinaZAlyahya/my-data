@@ -1,0 +1,26 @@
+{
+    "tahakom_ar": {
+        "file_name": "tahakom_ar.json"
+    },
+    "QA_ar": {
+        "file_name": "QA_ar.json"
+    },
+    "people_ar": {
+        "file_name": "people_ar.json"
+    },
+    "Saudi_Companies_ar": {
+        "file_name": "Saudi_Companies_ar.json"
+    },
+    "contentGenration_ar": {
+        "file_name": "contentGenration_ar.json"
+    },
+    "cultural_ar": {
+        "file_name": "cultural_ar.json"
+    },
+    "CIDAR": {
+        "file_name": "CIDAR.json"
+    },
+    "palm_general_msa": {
+        "file_name": "palm_general_msa.jsonl"
+    }
+}
